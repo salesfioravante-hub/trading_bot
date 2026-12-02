@@ -74,3 +74,16 @@ Resultado por tipo de trader (tercis de volatilidade), R$ por cliente/ano. "Rece
 | R$20.000 | mais arriscado | 1.282 | 891 | −391 | +70 |
 
 O bom trader sustenta a margem, mas recebe menos da metade do que paga: a "rentabilidade" dele é só o cashback, não vem das opções. Risco: seleção adversa (os bons cancelam). Retenção: preço por score, cashback progressivo, benefícios não financeiros. Se o dinheiro dele deve render via opções, é outro produto (investimento, risco dele).
+
+## Retenção do bom trader (`retencao.py`)
+
+Plano de R$20 mil, trader mais disciplinado, 4º ano simulado (R$ por cliente/ano):
+
+| Alavanca | Resultado dele | Margem da casa |
+|---|---|---|
+| Cashback fixo de 30% | −757 | +437 |
+| Cashback progressivo (30/40/50/55%) | −691 | +371 |
+| Desconto de 25% por score + cashback fixo | −488 | +248 |
+| Desconto de 40% por score + cashback fixo | −326 | +134 |
+
+O progressivo custa +R$32 por cliente/ano (+22%) e se paga se reduzir o churn do bom trader em 3 a 4 pontos percentuais (plano de R$5 mil: ~1 ponto, custo +R$5). Só 29% dos mais disciplinados têm 2 anos seguidos sem saque, então a escada raramente é usada. O desconto por score mexe mais no resultado, mas exige identificar o bom trader na entrada. Nenhuma alavanca deixa o resultado positivo. O efeito sobre o churn não é modelado.
