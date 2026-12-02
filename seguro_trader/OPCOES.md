@@ -61,3 +61,16 @@ Perda máxima: 58% (put spread), 8% (condor), 30% (butterfly), 3% (put credit sp
 - O retorno esperado do BOVA11 abaixo do CDI favorece puts; com retorno acima do CDI, o custo do hedge sobe.
 - Sem marcação a mercado intramês, margem exigida pela corretora, dividendos nem exercício antecipado (BOVA11 é americana).
 - O resseguro é precificado a 1,5× a perda esperada do cenário normal; cotação real pode ser diferente.
+
+## Quem sustenta o pote (`segmentos.py`)
+
+Resultado por tipo de trader (tercis de volatilidade), R$ por cliente/ano. "Recebe" = saques + cashback.
+
+| Plano | Tipo | Paga | Recebe | Resultado dele | Margem da casa |
+|---|---|---|---|---|---|
+| R$5.000 | mais disciplinado | 560 | 224 | −336 | +196 |
+| R$5.000 | mais arriscado | 560 | 387 | −173 | +32 |
+| R$20.000 | mais disciplinado | 1.282 | 528 | −754 | +434 |
+| R$20.000 | mais arriscado | 1.282 | 891 | −391 | +70 |
+
+O bom trader sustenta a margem, mas recebe menos da metade do que paga: a "rentabilidade" dele é só o cashback, não vem das opções. Risco: seleção adversa (os bons cancelam). Retenção: preço por score, cashback progressivo, benefícios não financeiros. Se o dinheiro dele deve render via opções, é outro produto (investimento, risco dele).
